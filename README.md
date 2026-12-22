@@ -60,6 +60,7 @@ Each section is sorted alphabetically. Every entry is reviewed against the [incl
 ## Productivity and Workflow
 
 - [Arabizi.io](https://arabizi.io) - Arabic keyboard that converts Latin-script Arabizi into Arabic as you type.
+- [QR Studio Free](https://qrstudiofree.com) - Browser-based QR code generator with 31 formats, custom logos, PNG/SVG export, batch CSV, and scanning.
 - [CarteVisite.io](https://cartevisite.io) - Double-sided business card maker with logo import and vCard QR codes.
 - [Cviya.com](https://cviya.com) - ATS-friendly resume builder with multi-language and right-to-left support.
 - [Draw.io](https://app.diagrams.net) - Open-source diagramming tool for flowcharts and system architecture.
